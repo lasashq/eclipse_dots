@@ -1,0 +1,15 @@
+[desktop_widgets.widget.weather_edp]
+box_height = 78.0
+box_width = 152.0
+cx = 1840.0
+cy = 1037.0
+output = "eDP-1"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "weather"
+
+    [desktop_widgets.widget.weather_edp.settings]
+    background_padding = 8
+    background_radius = 8
+    show_forecast = false

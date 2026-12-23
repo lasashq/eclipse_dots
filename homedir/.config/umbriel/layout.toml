@@ -1,0 +1,16 @@
+[layout]
+gap = 2
+extent_presets = [0.33333, 0.5, 0.66667]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+
+[layout.struts]
+left = 2
+right = 2
+top = 2
+bottom = 2
+
+
+[workspaces]
+empty_above = true

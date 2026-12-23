@@ -1,0 +1,17 @@
+[desktop_widgets]
+schema_version = 2
+widget_order = [
+    "audio_visualizer_edp",
+    "audio_visualizer_hdmi",
+    "media_player_hdmi",
+    "clock_hdmi",
+    "weather_hdmi",
+    "media_player_edp",
+    "clock_edp",
+    "weather_edp",
+]
+
+    [desktop_widgets.grid]
+    cell_size = 8
+    major_interval = 4
+    visible = true

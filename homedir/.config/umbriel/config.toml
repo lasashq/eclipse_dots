@@ -1,0 +1,14 @@
+# Umbriel compositor configuration
+[include]
+files = [
+  "autostart.toml",
+  "io.toml",
+  "layout.toml",
+  "appearance.toml", 
+  "animations.toml",
+  "window-rules.toml",
+  "binds.toml",
+]
+
+[include.optional]
+files = ["noctalia.toml"]

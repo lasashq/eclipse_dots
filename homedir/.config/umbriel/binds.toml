@@ -1,0 +1,51 @@
+[keybinds]
+"Super+Shift+A" = "cheatsheet-toggle"
+
+"Super+C" = { action = "window-close", repeat = false }
+"Super+Ctrl+Q" = "session-quit skip-confirmation"
+"Super+Ctrl+R" = "spawn reboot"
+"Super+Ctrl+P" = "spawn poweroff"
+"Super+S" = "window-toggle-floating"
+"Super+P" = "window-toggle-fullscreen"
+"Super+M" = "window-toggle-maximize"
+
+"XF86AudioMute" = "spawn noctalia msg volume-mute"
+"XF86AudioMicMute" = "spawn noctalia msg mic-mute"
+"XF86AudioRaiseVolume" = "spawn noctalia msg volume-up 5"
+"XF86AudioLowerVolume" = "spawn noctalia msg volume-down 5"
+"XF86MonBrightnessUp" = "spawn noctalia msg brightness-up"
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", cooldown_ms = 150 }
+"Super+XF86AudioRaiseVolume" = "spawn noctalia msg brightness-up 1%"
+"Super+XF86AudioLowerVolume" = "spawn noctalia msg brightness-down 1%"
+
+"Super+Left" = "window-focus-left"
+"Super+Right" = "window-focus-right"
+"Super+Up" = "window-focus-up"
+"Super+Down" = "window-focus-down"
+"Super+1" = "output-focus-right"
+"Super+2" = "output-focus-left"
+
+"Super+Shift+Left" = "window-move-left"
+"Super+Shift+Right" = "window-move-right"
+"Super+Shift+Up" = "window-move-up"
+"Super+Shift+Down" = "window-move-down"
+
+"Super+Shift+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
+"Super+Shift+WheelUp" = { action = "window-focus-left", cooldown_ms = 150 }
+"Super+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
+"Super+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
+
+"Super+Ctrl+Left" = "window-modify-primary-extent -0.02"
+"Super+Ctrl+Right" = "window-modify-primary-extent 0.02"
+"Super+Ctrl+Up" = "window-modify-secondary-extent -0.02"
+"Super+Ctrl+Down" = "window-modify-secondary-extent 0.02"
+
+"Super+Shift+grave" = "window-move-to-scratchpad"
+"Super+grave" = "scratchpad-toggle"
+"Super+Ctrl+grave" = "window-restore-from-scratchpad"
+
+
+[hot_corners.top_left]
+enabled = true
+delay_ms = 100
+action = "overview-open"

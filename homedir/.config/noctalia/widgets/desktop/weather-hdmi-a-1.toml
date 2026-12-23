@@ -1,0 +1,13 @@
+[desktop_widgets.widget.weather_hdmi]
+box_height = 78.0
+box_width = 152.0
+cx = 2480.0
+cy = 1397.0
+output = "HDMI-A-1"
+rotation = 0.0
+type = "weather"
+
+    [desktop_widgets.widget.weather_hdmi.settings]
+    background_padding = 8
+    background_radius = 8
+    show_forecast = false

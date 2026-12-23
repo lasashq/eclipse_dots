@@ -1,0 +1,16 @@
+[lockscreen_widgets.widget.clock_edp]
+box_height = 208.0
+box_width = 272.0
+cx = 960.0
+cy = 348.0
+output = "eDP-1"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+    [lockscreen_widgets.widget.clock_edp.settings]
+    background = false
+    background_opacity = 0.45
+    clock_style = "digital"
+    font_family = ""

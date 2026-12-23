@@ -1,0 +1,28 @@
+[lockscreen_widgets.widget.login_box_hdmi]
+box_height = 70.0
+box_width = 400.0
+cx = 1280.0
+cy = 1187.0
+output = "HDMI-A-1"
+placement_height = 1440.0
+placement_width = 2560.0
+rotation = 0.0
+type = "login_box"
+
+    [lockscreen_widgets.widget.login_box_hdmi.settings]
+    background_color = "surface_container"
+    background_opacity = 0.88
+    background_radius = 8.0
+    center_password_text = false
+    input_opacity = 1.0
+    input_radius = 6.0
+    layout = "compact"
+    show_caps_lock = true
+    show_keyboard_layout = true
+    show_login_button = true
+    show_media = true
+    show_media_controls = true
+    show_password_reveal = true
+    show_session_buttons = true
+    show_unlock_hint = false
+    show_weather = true

@@ -1,0 +1,18 @@
+[desktop_widgets.widget.media_player_hdmi]
+box_height = 160.0
+box_width = 392.0
+cx = 2204.0
+cy = 1356.0
+output = "HDMI-A-1"
+rotation = 0.0
+type = "media_player"
+
+    [desktop_widgets.widget.media_player_hdmi.settings]
+    album_art_background = true
+    album_art_blur = 0
+    audio_visualizer = true
+    background = true
+    background_opacity = 0.8
+    background_padding = 6
+    background_radius = 8
+    hide_when_no_media = true

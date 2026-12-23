@@ -1,0 +1,13 @@
+[theme]
+builtin = "Catppuccin"
+community_palette = "Catppuccin Mocha Mauve-Lavender"
+custom_palette = "mocha-custom-lavender"
+shell_mode = "dark"
+source = "custom"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "luciole", "umbriel" ]
+
+[wallpaper]
+directory = "~/Pictures/walls-catppuccin-mocha"

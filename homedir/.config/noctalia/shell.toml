@@ -1,0 +1,16 @@
+[shell]
+corner_radius_scale = 0.3
+niri_overview_type_to_launch_enabled = true
+password_style = "random"
+polkit_agent = true
+
+    [shell.launcher]
+    app_grid = true
+    compact = true
+    pinned = []
+
+    [shell.panel]
+    floating_layer = "top"
+    open_near_click_control_center = true
+    shadow = false
+    transparency_mode = "glass"

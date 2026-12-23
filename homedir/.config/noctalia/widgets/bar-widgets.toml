@@ -1,0 +1,31 @@
+[widget.battery]
+color = "#A6E3A1"
+display_mode = "graphic"
+icon_color = "#A6E3A1"
+show_label = false
+
+[widget.clock]
+capsule = true
+vertical_format = "%H%M — %d%m"
+
+[widget.control-center]
+capsule = true
+custom_image = "~/.icons/cachyos.svg"
+custom_image_colorize = true
+icon_color = "#A6E3A1"
+
+[widget.keyboard_layout]
+show_glyph = false
+font_family = "CaskaydiaCove NF"
+
+[widget.network]
+show_label = false
+
+[widget.volume]
+mute_color = "tertiary"
+show_label = false
+
+[widget.workspaces]
+hide_when_empty = true
+show_labels = false
+style = "focus_hint"

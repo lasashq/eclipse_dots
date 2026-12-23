@@ -1,0 +1,23 @@
+[appearance]
+prefer_no_csd = true
+border_width = 2
+outer_border_width = 0
+corner_radius = 6
+
+[appearance.blur]
+enabled = true
+client_requests = false
+optimized = false
+passes = 3
+radius = 5
+noise = 0.02
+
+[appearance.shadow]
+enabled = false
+
+[appearance.tab_bar]
+visible = false
+
+[overview]
+shortcuts = false
+titles = false

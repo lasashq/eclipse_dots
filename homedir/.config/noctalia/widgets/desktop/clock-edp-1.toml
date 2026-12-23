@@ -1,0 +1,14 @@
+[desktop_widgets.widget.clock_edp]
+box_height = 78.0
+box_width = 152.0
+cx = 1840.0
+cy = 955.0
+output = "eDP-1"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "clock"
+
+    [desktop_widgets.widget.clock_edp.settings]
+    background_padding = 0
+    background_radius = 8

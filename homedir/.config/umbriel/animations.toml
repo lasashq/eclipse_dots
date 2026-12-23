@@ -1,0 +1,30 @@
+[animation]
+enabled = true
+
+[animation.workspaces]
+curve = "spring:0.8,523"
+
+[animation.windows_in]
+duration_ms = 50
+curve = "easeout"
+
+[animation.windows_out]
+duration_ms = 50
+curve = "easeout"
+style = "fade"
+
+[animation.windows_move]
+curve = "spring:0.75,323"
+
+[animation.windows_resize]
+curve = "spring:0.85,423"
+
+[animation.windows_opacity]
+curve = "spring:0.85,423"
+
+[animation.overview]
+curve = "spring:0.85,800"
+workspace_curve = "spring:0.85,423"
+
+[animation.border]
+curve = "spring:0.85,423"

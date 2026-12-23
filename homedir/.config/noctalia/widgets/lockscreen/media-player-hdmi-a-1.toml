@@ -1,0 +1,19 @@
+[lockscreen_widgets.widget.media_player_hdmi]
+box_height = 0.0
+box_width = 0.0
+cx = 1070.0
+cy = 810.0
+output = "HDMI-A-1"
+placement_height = 1440.0
+placement_width = 2560.0
+rotation = 0.0
+type = "media_player"
+
+    [lockscreen_widgets.widget.media_player_hdmi.settings]
+    album_art_background = true
+    audio_visualizer = false
+    background = true
+    background_padding = 6
+    background_radius = 8
+    hide_when_no_media = true
+    layout = "vertical"

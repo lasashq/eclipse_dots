@@ -1,0 +1,23 @@
+[lockscreen]
+blurred_desktop = true
+edge_smoothness = 0.2
+transition_duration = 200
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "login_box_hdmi",
+    "login_box_edp",
+    "clock_edp",
+    "audio_visualizer_edp",
+    "clock_hdmi",
+    "audio_visualizer_hdmi",
+    "media_player_hdmi",
+    "media_player_edp"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true

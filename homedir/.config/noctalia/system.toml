@@ -1,0 +1,36 @@
+[brightness]
+enable_ddcutil = true
+
+[dock]
+active_monitor_only = true
+auto_hide = true
+background_opacity = 0.0
+concave_edge_corners = false
+enabled = true
+layer = "overlay"
+reserve_space = false
+shadow = false
+
+[idle]
+behavior_order = [ "lock", "screen-off", "idle-behavior" ]
+pre_action_fade_seconds = 5
+
+    [idle.behavior.idle-behavior]
+    action = "suspend"
+    enabled = true
+    lock_before_suspend = false
+    timeout = 600.0
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 180.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    locked_timeout = 120.0
+    timeout = 120.0
+
+[location]
+address = "Netherlands, Amsterdam"

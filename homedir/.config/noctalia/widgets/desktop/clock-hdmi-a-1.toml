@@ -1,0 +1,12 @@
+[desktop_widgets.widget.clock_hdmi]
+box_height = 78.0
+box_width = 152.0
+cx = 2480.0
+cy = 1315.0
+output = "HDMI-A-1"
+rotation = 0.0
+type = "clock"
+
+    [desktop_widgets.widget.clock_hdmi.settings]
+    background_padding = 0
+    background_radius = 8

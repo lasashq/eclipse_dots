@@ -1,0 +1,15 @@
+[include]
+autoload = false
+files = [
+    "bar.toml",
+    "control-center.toml",
+    "desktop-widgets.toml",
+    "lockscreen.toml",
+    "osd.toml",
+    "shell.toml",
+    "system.toml",
+    "theme-wallpaper.toml",
+    "widgets/bar-widgets.toml",
+    "widgets/desktop/",
+    "widgets/lockscreen/"
+]

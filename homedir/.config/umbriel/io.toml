@@ -1,0 +1,26 @@
+[output.HDMI-A-1]
+mode = "2560x1440@119.998"
+position = [1920, 0]
+scale = 1.0
+
+[output.eDP-1]
+mode = "1920x1080@60"
+position = [0, 200]
+scale = 1.0
+
+[input.keyboard]
+layout = "us,ru"
+options = "grp:win_space_toggle"
+numlock_toggle = true
+
+[input.touchpad]
+natural_scroll = true
+tap = true
+disable_while_typing = true
+
+[input.mouse]
+sensitivity = -0.5
+
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 0.2

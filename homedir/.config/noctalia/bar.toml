@@ -1,0 +1,26 @@
+[bar]
+order = [ "MyBar" ]
+
+    [bar.MyBar]
+    background_opacity = 0.44
+    border = "primary"
+    border_width = 2.0
+    capsule = true
+    capsule_opacity = 0.54
+    capsule_padding = 3.0
+    capsule_radius = 4
+    capsule_thickness = 0.75
+    color = "primary"
+    concave_edge_corners = false
+    end = [ "tray", "clipboard", "network", "bluetooth", "keyboard_layout", "volume", "battery" ]
+    font_weight = 700
+    icon_color = "primary"
+    margin_edge = 4
+    margin_ends = 4
+    padding = 6
+    position = "left"
+    radius = 6
+    scale = 1.4
+    shadow = false
+    start = [ "control-center", "workspaces" ]
+    widget_spacing = 12

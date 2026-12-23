@@ -1,0 +1,20 @@
+[desktop_widgets.widget.media_player_edp]
+box_height = 160.0
+box_width = 392.0
+cx = 1564.0
+cy = 996.0
+output = "eDP-1"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "media_player"
+
+    [desktop_widgets.widget.media_player_edp.settings]
+    album_art_background = true
+    album_art_blur = 0
+    audio_visualizer = true
+    background = true
+    background_opacity = 0.8
+    background_padding = 6
+    background_radius = 8
+    hide_when_no_media = true

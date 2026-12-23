@@ -1,0 +1,19 @@
+[lockscreen_widgets.widget.media_player_edp]
+box_height = 0.0
+box_width = 0.0
+cx = 736.0
+cy = 612.5
+output = "eDP-1"
+placement_height = 1080.0
+placement_width = 1920.0
+rotation = 0.0
+type = "media_player"
+
+    [lockscreen_widgets.widget.media_player_edp.settings]
+    album_art_background = true
+    audio_visualizer = false
+    background = true
+    background_padding = 6
+    background_radius = 8
+    hide_when_no_media = true
+    layout = "vertical"

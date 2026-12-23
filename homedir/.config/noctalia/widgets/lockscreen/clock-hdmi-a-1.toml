@@ -1,0 +1,16 @@
+[lockscreen_widgets.widget.clock_hdmi]
+box_height = 208.0
+box_width = 272.0
+cx = 1280.0
+cy = 496.0
+output = "HDMI-A-1"
+placement_height = 1440.0
+placement_width = 2560.0
+rotation = 0.0
+type = "clock"
+
+    [lockscreen_widgets.widget.clock_hdmi.settings]
+    background = false
+    background_opacity = 0.45
+    clock_style = "digital"
+    font_family = ""
